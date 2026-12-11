@@ -10,7 +10,7 @@ app.use(express.json());
 
 // YOUR BOT SERVER IP - MAKE SURE THIS IS EXACTLY CORRECT
 //const BACKEND_URL = 'http://ambassador.seyori.name.ng:2005'; 
-const BACKEND_URL = 'http://ddxl-void.duckdns.org:1901';
+const BACKEND_URL = 'https://michikowebsite-production-dcbe9df7.up.railway.app';
 
 // Forward all requests 
 app.all('*', async (req, res) => {
